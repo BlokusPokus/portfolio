@@ -1,0 +1,44 @@
+---
+title: 'Building SplitSound in Public | Part 4: Growth starts before it is ready'
+description: >-
+  SplitSound moved off AWS and a redesign began. Growth was parked for the migration, then started before the site was ready.
+date: 2026-12-25
+tags: ['splitsound', 'build-in-public', 'growth']
+draft: false
+---
+
+[Part 1](/blog/building-splitsound-part-1-the-problem) went up in April, [Part 3](/blog/building-splitsound-part-3-aws-audio-pipeline) in June. Since then three things happened: the move off AWS, a redesign that is still rolling out, and, later than it should have been, growth.
+
+## Why growth waited
+
+I parked growth while the migration ran. In my words: "the website wasn't ready to start getting customers. So I just wanted to be sure it was ready before."
+
+On 22 November I called the wait "a big mistake": "the plan needs to be started and in action for when the UI makeover is ready." So growth started then, while the house was still being built.
+
+## The move off AWS
+
+The migration is done. SplitSound doesn't run on AWS any more, and it isn't hosted on my Mac mini either. It runs on different tools Claude found and tested.
+
+How it feels: "there's a lot of different pieces. One of the things that is not as interesting is that you have to manage multiple subscriptions."
+
+## The redesign
+
+In November I picked a design called Strata blind, from unnamed cards: light stone, one sound lifted out like a band of rock. Two days later I wrote that I preferred another one, Two Plates, which looks like a two-colour print, but with punchy colours, and picked its new colours, Pool, blind too. On 25 November I kept the new layout and went back to SplitSound's own look, refined.
+
+Why it took that many tries: "LLMs come with a predefined style, that is very generic. And so wanting real creativity takes more work. And still work in progress to identify what makes a decent creative style."
+
+The style I went back to was my own idea, where I had been more creative. "Each LLM has its own style, and the Claude style is like very papery, like the same way its UI looks. So it gives that generic aspect."
+
+## Week 1: fixing the front door
+
+Before sending anyone to the site, the growth work read through every step a stranger takes, from the homepage to paying, in the code. The design team sent notes too. What was fixed and merged on 25 November:
+
+- The first free clip (1 credit, up to 30 seconds) used to fail on a longer clip. After these changes it says "This clip needs 2 credits, you have 1." and offers "Use a 30-second part".
+- A file over 5 minutes is refused before it uploads when the browser can read its length, and upload failures say what to do instead of "Part upload failed (500)".
+- Two leaks at the moment people pay, both fixed and merged the same day. After signing in, the pack you tapped is remembered, with a "Continue to checkout" button. After paying, the page was changed to show "Payment received", the new balance and a "Run a clip" button, where before it showed a thank-you note with no number. When they merged, neither had been checked on a real purchase.
+
+## The takeaway
+
+Start the front door before the house is finished.
+
+When did you first tell people about something you were building?
